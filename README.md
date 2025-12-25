@@ -5,7 +5,7 @@
 
 - 🤝 I’m currently looking for job opportunity in **Front-end develpement and data analyst domain**
 
-- 📫 reach me through **libangifty2703@gmail.com**
+- 📫 Reach me through **libangifty2703@gmail.com**
 
 
 
